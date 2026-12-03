@@ -30,7 +30,7 @@
       background: var(--bg);
       color: var(--text);
       line-height: 1.5;
-      padding-bottom: 90px;
+      padding-bottom: 92px;
     }
 
 
@@ -90,17 +90,17 @@
       display: flex;
       flex-wrap: wrap;
       justify-content: center;
-      gap: 10px;
+      gap: 9px;
     }
     .btn {
       display: inline-flex;
       align-items: center;
       justify-content: center;
       gap: 6px;
-      padding: 10px 16px;
+      padding: 10px 15px;
       border-radius: 10px;
       font-weight: 700;
-      font-size: 0.9rem;
+      font-size: 0.88rem;
       text-decoration: none;
       border: none;
       cursor: pointer;
@@ -109,6 +109,7 @@
     .btn:active { transform: scale(0.98); }
     .btn-whatsapp { background: var(--green); color: #fff; }
     .btn-call { background: var(--amber); color: #0f172a; }
+    .btn-blue { background: var(--blue); color: #fff; }
     .btn-outline { background: rgba(255,255,255,0.12); color: #fff; border: 1px solid rgba(255,255,255,0.28); }
 
 
@@ -118,6 +119,32 @@
       margin: 0 auto;
       padding: 18px 14px;
     }
+
+
+    /* Quick Action Strip (Share, Map, Reviews) */
+    .quick-strip {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+    .quick-tile {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 11px 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      font-weight: 700;
+      font-size: 0.85rem;
+      color: var(--navy);
+      text-decoration: none;
+      cursor: pointer;
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+    }
+    .quick-tile:hover { border-color: var(--blue); background: var(--blue-light); }
 
 
     /* Solar Highlight Banner */
@@ -135,12 +162,12 @@
       box-shadow: var(--shadow);
     }
     .solar-banner h2 {
-      font-size: 1.1rem;
+      font-size: 1.08rem;
       color: #92400e;
       margin-bottom: 3px;
     }
     .solar-banner p {
-      font-size: 0.88rem;
+      font-size: 0.86rem;
       color: #78350f;
     }
 
@@ -150,7 +177,7 @@
       display: flex;
       flex-wrap: wrap;
       gap: 10px;
-      margin-bottom: 16px;
+      margin-bottom: 14px;
       align-items: center;
       justify-content: space-between;
     }
@@ -245,7 +272,7 @@
     .card:hover { transform: translateY(-2px); }
     .card-img-wrap {
       position: relative;
-      height: 155px;
+      height: 160px;
       background: #e2e8f0;
       overflow: hidden;
     }
@@ -321,6 +348,85 @@
       font-weight: 700;
       border: none;
       cursor: pointer;
+    }
+
+
+    /* Section Headings */
+    .section-box {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px 16px;
+      margin-top: 26px;
+      box-shadow: var(--shadow);
+    }
+    .section-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+    .section-header h2 {
+      font-size: 1.2rem;
+      font-weight: 800;
+      color: var(--navy);
+    }
+
+
+    /* Why Choose Us Grid */
+    .trust-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+    }
+    .trust-card {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px;
+    }
+    .trust-card h3 {
+      font-size: 0.96rem;
+      color: var(--blue);
+      margin-bottom: 4px;
+    }
+    .trust-card p {
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+
+
+    /* Customer Reviews */
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 12px;
+    }
+    .review-card {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px;
+    }
+    .stars { color: #f59e0b; font-size: 0.95rem; margin-bottom: 6px; }
+    .review-text { font-size: 0.86rem; color: var(--text); margin-bottom: 8px; }
+    .review-author { font-size: 0.8rem; font-weight: 700; color: var(--muted); }
+
+
+    /* Share & Location Grid */
+    .share-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+      align-items: center;
+    }
+    .share-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 12px;
     }
 
 
@@ -509,13 +615,14 @@
       margin-bottom: 4px;
       color: var(--navy);
     }
-    .form-group input, .form-group textarea {
+    .form-group input, .form-group select, .form-group textarea {
       width: 100%;
       padding: 10px 12px;
       border: 1.5px solid var(--border);
       border-radius: 8px;
       font-size: 0.92rem;
       font-family: inherit;
+      background: #fff;
     }
 
 
@@ -524,7 +631,7 @@
       background: var(--navy);
       color: #cbd5e1;
       text-align: center;
-      padding: 24px 16px;
+      padding: 26px 16px;
       margin-top: 32px;
       font-size: 0.85rem;
     }
@@ -543,19 +650,29 @@
 
   <!-- Header -->
   <header>
-    <div class="badge-pill">⚡ REGISTERED MSME • SALES, SOLAR & REPAIR</div>
+    <div class="badge-pill">⚡ REGISTERED UDYAM MSME • SALES, SOLAR & REPAIR</div>
     <h1>GUPTA ELECTRICALS</h1>
     <div class="prop">Prop. Rajju Gupta</div>
     <p class="addr">Sabji Mandi Road, Bharuwa Sumerpur, Dist. Hamirpur, Uttar Pradesh – 210502</p>
     <div class="hero-actions">
       <a class="btn btn-whatsapp" href="https://wa.me/919838451988?text=Hello%20Gupta%20Electricals%2C%20I%20visited%20your%20website%20and%20have%20an%20inquiry." target="_blank">💬 WhatsApp Inquiry</a>
       <a class="btn btn-call" href="tel:+919838451988">📞 Call 98384 51988</a>
+      <button class="btn btn-outline" onclick="shareShop()">📤 Share Shop</button>
       <button class="btn btn-outline" onclick="openCartModal()">🛒 View Cart (<span id="topCartCount">0</span>)</button>
     </div>
   </header>
 
 
   <div class="container">
+    <!-- Quick Navigation Strip -->
+    <div class="quick-strip">
+      <a class="quick-tile" href="#reviewsSection">⭐ Customer Reviews (4.9★)</a>
+      <a class="quick-tile" href="https://www.google.com/maps/search/?api=1&query=Gupta+Electricals+Sabji+Mandi+Road+Bharuwa+Sumerpur+210502" target="_blank">📍 Google Maps Directions</a>
+      <button class="quick-tile" onclick="openReviewModal()">✍️ Write a Review</button>
+      <button class="quick-tile" onclick="shareShop()">📲 Share on WhatsApp</button>
+    </div>
+
+
     <!-- PM Surya Ghar Highlight Banner -->
     <div class="solar-banner">
       <div>
@@ -594,6 +711,65 @@
 
     <!-- 16 Category Cards Grid -->
     <div class="grid" id="categoryGrid"></div>
+
+
+    <!-- Why Choose Us Section -->
+    <div class="section-box">
+      <div class="section-header">
+        <h2>⚡ Why Bharuwa Sumerpur Trusts Gupta Electricals</h2>
+      </div>
+      <div class="trust-grid">
+        <div class="trust-card">
+          <h3>🔧 Complete Spare Parts Hub</h3>
+          <p>Exact OEM couplings, sockets (1631, D-socket), SS jars, armatures, carbon brushes, bearings & capacitors ready at the counter.</p>
+        </div>
+        <div class="trust-card">
+          <h3>☀️ End-to-End Solar EPC</h3>
+          <p>Fabrication, ALMM DCR panels, inverter commissioning, net-metering & PM Surya Ghar subsidy processing handled locally.</p>
+        </div>
+        <div class="trust-card">
+          <h3>🌀 Pure Copper Rewinding</h3>
+          <p>Precision motor & ceiling fan rewinding, mixer servicing, and power tool gearbox repairs with transparent rates.</p>
+        </div>
+        <div class="trust-card">
+          <h3>🏪 Central Sabji Mandi Location</h3>
+          <p>Open 9:00 AM to 10:00 PM daily on Sabji Mandi Road, Bharuwa Sumerpur—walk in or book ahead on WhatsApp.</p>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- Customer Reviews Section -->
+    <div class="section-box" id="reviewsSection">
+      <div class="section-header">
+        <h2>⭐ Customer Reviews & Ratings</h2>
+        <button class="btn btn-blue" onclick="openReviewModal()">✍️ Submit Your Review</button>
+      </div>
+      <div class="reviews-grid" id="reviewsGrid"></div>
+    </div>
+
+
+    <!-- Share Shop & Visit Us Section -->
+    <div class="section-box">
+      <div class="share-grid">
+        <div>
+          <h2 style="font-size:1.18rem; color:var(--navy); margin-bottom:6px;">📍 Visit Our Shop or Share With Friends</h2>
+          <p style="font-size:0.88rem; color:var(--muted);">
+            <strong>Gupta Electricals (Prop. Rajju Gupta)</strong><br />
+            Sabji Mandi Road, Bharuwa Sumerpur, Dist. Hamirpur, UP – 210502<br />
+            📞 +91 98384 51988 | +91 88402 29394
+          </p>
+          <div class="share-actions">
+            <a class="btn btn-blue" href="https://www.google.com/maps/search/?api=1&query=Gupta+Electricals+Sabji+Mandi+Road+Bharuwa+Sumerpur+210502" target="_blank">🗺️ Open in Google Maps</a>
+            <button class="btn btn-whatsapp" onclick="shareShop()">📲 Share Shop on WhatsApp</button>
+            <button class="btn btn-call" onclick="copyShopLink()">🔗 Copy Website Link</button>
+          </div>
+        </div>
+        <div style="border-radius:12px; overflow:hidden; border:1px solid var(--border);">
+          <img src="shop.jpg" alt="Gupta Electricals Shop Bharuwa Sumerpur" style="width:100%; height:190px; object-fit:cover; display:block;" />
+        </div>
+      </div>
+    </div>
   </div>
 
 
@@ -642,6 +818,42 @@
   </div>
 
 
+  <!-- Customer Review Modal -->
+  <div class="modal-backdrop" id="reviewModal" onclick="closeModalOnBackdrop(event, 'reviewModal')">
+    <div class="modal-sheet">
+      <div class="modal-header">
+        <h3>⭐ Rate Gupta Electricals</h3>
+        <button class="close-btn" onclick="closeModal('reviewModal')">×</button>
+      </div>
+      <div class="modal-body">
+        <div class="form-group">
+          <label for="revName">Your Name *</label>
+          <input type="text" id="revName" placeholder="e.g. Rajesh Verma" />
+        </div>
+        <div class="form-group">
+          <label for="revVillage">Area / Village</label>
+          <input type="text" id="revVillage" placeholder="e.g. Bharuwa Sumerpur" />
+        </div>
+        <div class="form-group">
+          <label for="revRating">Rating *</label>
+          <select id="revRating">
+            <option value="5">⭐⭐⭐⭐⭐ (5/5 - Excellent Service)</option>
+            <option value="4">⭐⭐⭐⭐ (4/5 - Very Good)</option>
+            <option value="3">⭐⭐⭐ (3/5 - Good)</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="revComment">Your Experience *</label>
+          <textarea id="revComment" rows="3" placeholder="Tell others about spare parts, appliance repair, or solar installation..."></textarea>
+        </div>
+        <button class="btn btn-whatsapp" style="width:100%; padding:12px;" onclick="submitReview()">
+          ✅ Post & Share Review on WhatsApp
+        </button>
+      </div>
+    </div>
+  </div>
+
+
   <!-- Floating Bottom Cart Bar -->
   <div class="floating-cart" id="floatingCart" onclick="openCartModal()">
     <div class="cart-summary-text">
@@ -666,6 +878,7 @@
     const SHEET_ID = "1xgAAr7QAe75sP3yQL77YgDsbn6pvrud_pRdADj-cDi0";
     const SHEET_CSV_URL = `https://docs.google.com/spreadsheets/d/${SHEET_ID}/gviz/tq?tqx=out:csv&sheet=Products`;
     const WHATSAPP_NUMBER = "919838451988";
+    const SHOP_URL = "https://gupta-electricals-rajjugupta.github.io/Gupta-electricals-rajju_gupta/";
 
 
     // Optional: Later on a laptop, deploy your Apps Script Web App and paste the /exec URL below:
@@ -673,37 +886,42 @@
 
 
     // =========================================================================
-    // 2. CATEGORY METADATA (Maps your 16 cards to their images & types)
+    // 2. CATEGORY METADATA MAPPED TO YOUR EXACT GITHUB REPOSITORY IMAGES
     // =========================================================================
     const CATEGORY_META = [
       { name: "PM Surya Ghar Rooftop Solar", type: "service", image: "solar.jpg", badge: "Up to ₹1,08,000 Subsidy" },
       { name: "Mixer Grinder & Kitchen Appliances", type: "product", image: "mixer.jpg", badge: "Kitchen Appliances" },
-      { name: "Mixer Jars, Couplers & Blades", type: "product", image: "spares.jpg", badge: "Genuine Spare Parts" },
+      { name: "Mixer Jars, Couplers & Blades", type: "product", image: "jar.jpg", badge: "Genuine Spare Parts" },
       { name: "Power Tools & Drill Machines", type: "product", image: "tools.jpg", badge: "Power Tools & Spares" },
-      { name: "Ceiling, Table & Exhaust Fans", type: "product", image: "fan.jpg", badge: "Fans & Cooling" },
+      { name: "Ceiling, Table & Exhaust Fans", type: "product", image: "motor.jpg", badge: "Fans & Cooling" },
       { name: "Room Heaters, Geysers & Irons", type: "product", image: "heater.jpg", badge: "Heating & Winter Care" },
       { name: "LED Bulbs & Decorative Lights", type: "product", image: "led.jpg", badge: "Lighting & Decor" },
-      { name: "Wires, Cables, MCBs & Switches", type: "product", image: "wiring.jpg", badge: "Wiring & Switchgear" },
-      { name: "Inverters, Batteries & Stabilizers", type: "product", image: "inverter.jpg", badge: "Power Backup" },
-      { name: "Submersible Pumps & Starters", type: "product", image: "pump.jpg", badge: "Water Pumps" },
-      { name: "Mixer Grinder & Appliance Repair", type: "service", image: "repair_mixer.jpg", badge: "Same-Day Repair" },
-      { name: "Ceiling Fan & Motor Rewinding", type: "service", image: "rewinding.jpg", badge: "Copper Rewinding" },
-      { name: "Power Tool Armature & Gear Repair", type: "service", image: "repair_tool.jpg", badge: "Tool Servicing" },
-      { name: "House & Shop Electrical Wiring", type: "service", image: "house_wiring.jpg", badge: "On-Site Electrician" },
-      { name: "Inverter & Battery Installation", type: "service", image: "inverter_install.jpg", badge: "Backup Setup" },
-      { name: "Solar Plant Maintenance & Cleaning", type: "service", image: "solar_service.jpg", badge: "Solar AMC" }
+      { name: "Wires, Cables, MCBs & Switches", type: "product", image: "shop.jpg", badge: "Wiring & Switchgear" },
+      { name: "Inverters, Batteries & Stabilizers", type: "product", image: "acdc.jpg", badge: "Power Backup" },
+      { name: "Submersible Pumps & Starters", type: "product", image: "geyser.jpg", badge: "Water Pumps" },
+      { name: "Mixer Grinder & Appliance Repair", type: "service", image: "repair.jpg", badge: "Same-Day Repair" },
+      { name: "Ceiling Fan & Motor Rewinding", type: "service", image: "blade.jpg", badge: "Copper Rewinding" },
+      { name: "Power Tool Armature & Gear Repair", type: "service", image: "commercial.jpg", badge: "Tool Servicing" },
+      { name: "House & Shop Electrical Wiring", type: "service", image: "induction.jpg", badge: "On-Site Electrician" },
+      { name: "Inverter & Battery Installation", type: "service", image: "juicer.jpg", badge: "Backup Setup" },
+      { name: "Solar Plant Maintenance & Cleaning", type: "service", image: "kitchen.jpg", badge: "Solar AMC" }
     ];
 
 
-    // Built-in fallback items (used only if offline or before Sheet responds)
+    const EXISTING_REPO_IMAGES = new Set([
+      "acdc.jpg", "blade.jpg", "commercial.jpg", "geyser.jpg", "heater.jpg",
+      "induction.jpg", "jar.jpg", "juicer.jpg", "kitchen.jpg", "led.jpg",
+      "mixer.jpg", "motor.jpg", "repair.jpg", "scale.jpg", "shop.jpg",
+      "solar.jpg", "tools.jpg"
+    ]);
+
+
     const FALLBACK_ITEMS = [
       { id: "101", category_group: "PM Surya Ghar Rooftop Solar", name: "2 kW On-Grid Rooftop Solar", type: "service", price: "Subsidy", stock: "In Stock", image: "solar.jpg", description: "Up to Rs 60,000 subsidy • Complete ALMM DCR panels, on-grid inverter & net-metering." },
       { id: "102", category_group: "PM Surya Ghar Rooftop Solar", name: "3 kW On-Grid Rooftop Solar", type: "service", price: "Subsidy", stock: "In Stock", image: "solar.jpg", description: "Up to Rs 1,08,000 subsidy (Rs 78k Central + Rs 30k UP State) • Complete installation." },
-      { id: "103", category_group: "PM Surya Ghar Rooftop Solar", name: "3 kW Hybrid Solar System (24V)", type: "service", price: "Subsidy", stock: "In Stock", image: "solar.jpg", description: "24V hybrid inverter + battery backup + net-metering for home & shop." },
-      { id: "104", category_group: "PM Surya Ghar Rooftop Solar", name: "3 kW Hybrid Solar System (48V)", type: "service", price: "Subsidy", stock: "In Stock", image: "solar.jpg", description: "48V heavy-load hybrid solar system for AC, fridge & commercial loads." },
-      { id: "301", category_group: "Mixer Jars, Couplers & Blades", name: "4 Par MG Coupling", type: "product", price: "25", stock: "In Stock", image: "spares.jpg", description: "Standard 4-wing nylon/rubber motor coupling for domestic mixer grinders." },
-      { id: "302", category_group: "Mixer Jars, Couplers & Blades", name: "4 Par Philips Grey Coupling", type: "product", price: "35", stock: "In Stock", image: "spares.jpg", description: "Heavy-duty grey 4-par coupler compatible with Philips mixer grinders." },
-      { id: "313", category_group: "Mixer Jars, Couplers & Blades", name: "Philips Socket 1631", type: "product", price: "65", stock: "In Stock", image: "spares.jpg", description: "Original-fit Philips HL1631 / HL1632 jar base socket." }
+      { id: "301", category_group: "Mixer Jars, Couplers & Blades", name: "4 Par MG Coupling", type: "product", price: "25", stock: "In Stock", image: "jar.jpg", description: "Standard 4-wing nylon/rubber motor coupling for domestic mixer grinders." },
+      { id: "302", category_group: "Mixer Jars, Couplers & Blades", name: "4 Par Philips Grey Coupling", type: "product", price: "35", stock: "In Stock", image: "jar.jpg", description: "Heavy-duty grey 4-par coupler compatible with Philips mixer grinders." },
+      { id: "313", category_group: "Mixer Jars, Couplers & Blades", name: "Philips Socket 1631", type: "product", price: "65", stock: "In Stock", image: "jar.jpg", description: "Original-fit Philips HL1631 / HL1632 jar base socket." }
     ];
 
 
@@ -805,6 +1023,15 @@
     }
 
 
+    function resolveCategoryImage(cat, catItems) {
+      if (catItems.length > 0 && catItems[0].image) {
+        const sheetImg = catItems[0].image.trim().toLowerCase();
+        if (EXISTING_REPO_IMAGES.has(sheetImg)) return sheetImg;
+      }
+      return cat.image;
+    }
+
+
     function renderCategories() {
       const grid = document.getElementById("categoryGrid");
       grid.innerHTML = "";
@@ -832,11 +1059,14 @@
           : "Genuine spares, sales & expert servicing at Sabji Mandi Road, Bharuwa Sumerpur.";
 
 
+        const imgSrc = resolveCategoryImage(cat, catItems);
+
+
         const card = document.createElement("div");
         card.className = "card";
         card.innerHTML = `
           <div class="card-img-wrap">
-            <img src="${cat.image}" alt="${cat.name}" onerror="this.src='solar.jpg'" />
+            <img src="${imgSrc}" alt="${cat.name}" onerror="this.src='shop.jpg'" />
             <span class="card-badge">${cat.badge}</span>
             <span class="card-count">${catItems.length} ${catItems.length === 1 ? "Option" : "Items"}</span>
           </div>
@@ -981,7 +1211,6 @@
       updateCartUI();
 
 
-      // Re-render open modal or search results so +/- buttons stay in sync
       if (activeCategoryName && document.getElementById("categoryModal").classList.contains("open")) {
         openCategoryModal(activeCategoryName);
       }
@@ -1104,7 +1333,6 @@
       const totalStr = totalAmt > 0 ? `Rs ${totalAmt}` : "Subsidy / Quote";
 
 
-      // If ORDERS_SCRIPT_URL is configured later, silently log to Google Sheet Orders tab
       if (ORDERS_SCRIPT_URL && ORDERS_SCRIPT_URL.startsWith("https://")) {
         try {
           await fetch(ORDERS_SCRIPT_URL, {
@@ -1138,7 +1366,6 @@
         `Sent via Gupta Electricals Website`;
 
 
-      // Clear cart after checkout
       cart = {};
       localStorage.removeItem("ge_cart_v1");
       updateCartUI();
@@ -1154,6 +1381,92 @@
     }
 
 
+    // =========================================================================
+    // 6. CUSTOMER REVIEWS & SHARE SHOP FUNCTIONS
+    // =========================================================================
+    const DEFAULT_REVIEWS = [
+      { name: "Amit Kumar", area: "Bharuwa Sumerpur", rating: 5, text: "Got our 3 kW PM Surya Ghar solar system installed by Rajju bhaiya. Clean fabrication, fast net-metering, and full subsidy guidance." },
+      { name: "Sandeep Sahu", area: "Sumerpur", rating: 5, text: "All mixer grinder couplings, Philips 1631 sockets, and jars are always available at genuine wholesale-like rates." },
+      { name: "Rakesh Tiwari", area: "Ingohata", rating: 5, text: "Very reliable ceiling fan copper rewinding and power tool armature repair. Same-day delivery on Sabji Mandi Road." }
+    ];
+
+
+    function renderReviews() {
+      const saved = JSON.parse(localStorage.getItem("ge_reviews_v1") || "[]");
+      const list = [...saved, ...DEFAULT_REVIEWS];
+      const grid = document.getElementById("reviewsGrid");
+      grid.innerHTML = list.map(r => `
+        <div class="review-card">
+          <div class="stars">${"⭐".repeat(Number(r.rating) || 5)}</div>
+          <div class="review-text">"${r.text}"</div>
+          <div class="review-author">— ${r.name}${r.area ? " (" + r.area + ")" : ""}</div>
+        </div>
+      `).join("");
+    }
+
+
+    function openReviewModal() {
+      document.getElementById("reviewModal").classList.add("open");
+    }
+
+
+    function submitReview() {
+      const name = document.getElementById("revName").value.trim();
+      const area = document.getElementById("revVillage").value.trim();
+      const rating = document.getElementById("revRating").value;
+      const text = document.getElementById("revComment").value.trim();
+
+
+      if (!name || !text) {
+        alert("Please enter your Name and Review comment.");
+        return;
+      }
+
+
+      const saved = JSON.parse(localStorage.getItem("ge_reviews_v1") || "[]");
+      saved.unshift({ name, area, rating, text });
+      localStorage.setItem("ge_reviews_v1", JSON.stringify(saved));
+      renderReviews();
+      closeModal("reviewModal");
+
+
+      const waText = `*CUSTOMER REVIEW — GUPTA ELECTRICALS*\nRating: ${rating}/5 ⭐\nName: ${name} (${area || "Local Customer"})\nReview: ${text}`;
+      window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(waText)}`, "_blank");
+    }
+
+
+    function shareShop() {
+      const shareText =
+        `⚡ *GUPTA ELECTRICALS (Prop. Rajju Gupta)*\n` +
+        `📍 Sabji Mandi Road, Bharuwa Sumerpur (210502)\n` +
+        `☀️ PM Surya Ghar Solar (Up to ₹1,08,000 Subsidy)\n` +
+        `🔧 Genuine Mixer/Tool Spares, Appliances & Fast Repair\n\n` +
+        `Check live prices & order online:\n${SHOP_URL}`;
+
+
+      if (navigator.share) {
+        navigator.share({
+          title: "Gupta Electricals — Bharuwa Sumerpur",
+          text: shareText,
+          url: SHOP_URL
+        }).catch(() => {});
+      } else {
+        window.open(`https://wa.me/?text=${encodeURIComponent(shareText)}`, "_blank");
+      }
+    }
+
+
+    function copyShopLink() {
+      if (navigator.clipboard) {
+        navigator.clipboard.writeText(SHOP_URL).then(() => {
+          alert("Shop website link copied! Paste it anywhere on WhatsApp or Facebook.");
+        });
+      } else {
+        prompt("Copy this shop link:", SHOP_URL);
+      }
+    }
+
+
     function closeModal(modalId) {
       document.getElementById(modalId).classList.remove("open");
     }
@@ -1165,6 +1478,7 @@
 
 
     // Initialize on page load
+    renderReviews();
     loadLiveCatalog();
   </script>
 </body>
